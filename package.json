@@ -1,0 +1,17 @@
+{
+  "name": "fibonachi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "private": true,
+  "keywords": [],
+  "author": "Igor",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
